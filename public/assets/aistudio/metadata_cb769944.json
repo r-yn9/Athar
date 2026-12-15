@@ -1,0 +1,6 @@
+{
+  "name": "Dhafra Connect",
+  "description": "Discover. Experience. Connect. A unified tourism, marketplace, rewards, local opportunities, and business portal for Al Dhafra.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

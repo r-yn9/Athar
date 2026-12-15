@@ -1,11 +1,15 @@
-<div align="center">
+# Dhafra Connect (flat layout)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Every file is in this one folder. No subfolders.
 
-  <h1>Built with AI Studio</h2>
+## Run it
+    npm install --legacy-peer-deps
+    npm run dev
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Build
+    npm run build
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+Notes:
+- `--legacy-peer-deps` is needed because of an esbuild/vite version clash in package.json.
+- Imports are `./FileName`, and images are served from the project root (`/liwa_desert_oasis_....jpg`).
+- Design rules are in DESIGN_NOTES.md. The design system itself is index.css and ui.tsx.
